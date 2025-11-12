@@ -1,0 +1,53 @@
+
+.icon-sm{
+    font-size: 2rem;
+}
+
+/* Large */
+.image-lg{
+    height: 9rem;
+    width: 9rem;
+    object-fit: cover;
+}
+
+/* like button */
+.fa-heart{
+    font-size: 1.5rem;
+}
+
+/* rxtra small font */
+.xsmall{
+    font-size: 0.65rem;
+}
+
+.icon-lg{
+    font-size: 9rem;
+}
+
+.avatar-lg{
+    height: 9rem;
+    width: 9rem;
+    object-fit: cover;
+}
+
+.avatar-sm{
+    height: 2rem;
+    width: 2rem;
+    object-fit: cover;
+}
+
+.avatar-md{
+    height: 3.5rem;
+    width: 3.5rem;
+    object-fit: cover;
+}
+
+.icon-md{
+    font-size: 3.5rem;
+}
+
+.image-md{
+    height: 3.5rem;
+    width: 3.5rem;
+    object-fit: cover;
+}
